@@ -8,8 +8,8 @@ export const SITE = {
   name: "Fernanda Donoso",
   tagline: "Asesoría y Gestión Inmobiliaria",
   /** Número en formato internacional, solo dígitos (para links de WhatsApp). */
-  whatsapp: "56993316129",
-  whatsappDisplay: "+56 9 9331 6129",
+  whatsapp: "56945495455",
+  whatsappDisplay: "+56 9 4549 5455",
   email: "",
   instagram: "",
   zone: "Viña del Mar, Valparaíso, Reñaca y Concón",
