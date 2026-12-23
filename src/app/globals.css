@@ -113,19 +113,6 @@ html.js [data-split]:not([data-ready]) {
   }
 }
 
-/* Cursor personalizado de la web pública (solo con mouse) */
-@media (pointer: fine) {
-  html.has-cursor .site,
-  html.has-cursor .site * {
-    cursor: none !important;
-  }
-  html.has-cursor .site input,
-  html.has-cursor .site textarea,
-  html.has-cursor .site select {
-    cursor: text !important;
-  }
-}
-
 /* Evita palabras sueltas en la última línea */
 h1, h2, h3, blockquote, .font-serif { text-wrap: balance; }
 p { text-wrap: pretty; }
